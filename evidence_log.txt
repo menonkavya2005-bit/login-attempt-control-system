@@ -1,0 +1,8 @@
+2026-12-13T15:02:00 username=demo result=FAILURE
+2026-12-13T15:02:01 username=demo result=FAILURE
+2026-12-13T15:02:01 username=demo result=FAILURE
+2026-12-13T15:02:01 username=demo result=FAILURE
+2026-12-13T15:02:01 username=demo result=SUCCESS
+2026-12-13T15:02:01 username=unknown-user result=FAILURE
+ 
+ 
